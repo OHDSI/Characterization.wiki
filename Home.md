@@ -53,7 +53,11 @@ Dependencies:
 
 The package needs to have functions to create study settings, create database results tables, execute each study type, generate plots of tables of results, save results as csv files or to a database.
 
-[add table]
+
+Name | Description | Input | Output
+-- | -- | -- | --
+createTimeToEventSettings | Create a setting object for the time to event analysis | targetIds, outcomeIds | List of class ‘timeToEventSettings’ with pair grid of all target and outcome combinations 
+
 
 In OhdsiShinyModules we will create shiny modules for viewing the results and contain the rmarkdown templates for generating the protocol.
 
